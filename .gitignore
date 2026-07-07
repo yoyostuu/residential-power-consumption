@@ -1,0 +1,14 @@
+# Dataset files
+household_power_consumption.txt
+processed_data.csv
+
+# Large outputs directory (contains large .npy, .csv, and .pkl files)
+outputs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
